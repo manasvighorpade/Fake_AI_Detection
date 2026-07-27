@@ -98,20 +98,21 @@ Evaluation Metrics:
 ## 📸 Project Screenshots
 
 ### Home Page
+<img width="2560" height="1515" alt="D33882C6-0714-42AF-A441-65849F510D8B_1_201_a" src="https://github.com/user-attachments/assets/cd8fd1dd-e583-4e8b-9550-18e5135121f2" />
 
-*(Add screenshot here)*
 
 ### Prediction Result
+<img width="2560" height="1515" alt="7863FCF4-A009-4D32-8956-A2D8AC4A9BF0_1_201_a" src="https://github.com/user-attachments/assets/9aebf743-4649-4144-89ba-ccbe8920da69" />
 
-*(Add screenshot here)*
 
 ### Accuracy Graph
+<img width="1280" height="832" alt="1F3C44A3-EF8D-4283-A108-65D2D106F266" src="https://github.com/user-attachments/assets/0852f651-d929-4b0b-982f-94ca4eaf1655" />
 
-*(Add screenshot here)*
 
 ### ROC Curve
 
-*(Add screenshot here)*
+<img width="1280" height="832" alt="ACEA6770-8F0E-4EEE-9381-101191C0E6C7" src="https://github.com/user-attachments/assets/416de0ae-f52e-4815-800e-fd8a35b2539b" />
+
 
 ---
 
